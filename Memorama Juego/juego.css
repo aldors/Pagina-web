@@ -1,0 +1,68 @@
+body{
+    background-color: blueviolet;
+    background: linear-gradient(90deg, rgba(131, 58, 188, 1) 0%,
+    rgba(253, 29, 29, 1) 50%, rgba(195, 176, 69 1) 100%);
+    color: white;
+    font-family: Fira Code Light;
+}
+
+main{
+    width: 800px;
+    margin: 100px auto 50px;
+    display: flex;
+    align-items: center;
+}
+
+.section1{
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 0 10px 10px 10px;
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+}
+
+button{
+    height: 100px;
+    width: 100px;
+    color: black;
+    font-size: 20px;
+    border-radius: 10px;
+    font-size: 40px;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+.section2{
+    background-color: rgba(255, 255, 255, 0.2);
+    width: 260px;
+    height: 400px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.estadisticas{
+    border: 1px solid white;
+    height: 90px;
+    border-radius: 10px;
+    padding: 10px 30px;
+}
+
+label{
+    color: aqua;
+    font-weight: bold;
+}
+
+select{
+    padding: 5px;
+    font-family: Fira Code Medium;
+    font-weight: bold;
+    background-color: whitesmoke;
+}
+
+option{
+    color: blue;
+}
